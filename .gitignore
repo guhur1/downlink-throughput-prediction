@@ -3,13 +3,6 @@ __pycache__/
 *.py[cod]
 .ipynb_checkpoints/
 
-# Local experiment artifacts
-catboost_info/
-exp_figs/
-
-# Dataset files (do not publish raw data by default)
-Train.csv
-
 # OS/editor files
 .DS_Store
 Thumbs.db
